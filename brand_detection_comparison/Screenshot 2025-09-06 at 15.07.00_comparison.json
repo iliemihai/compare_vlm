@@ -1,0 +1,113 @@
+{
+  "timestamp": "2025-09-07T23:16:57.283345",
+  "image": "Screenshot 2025-09-06 at 15.07.00.png",
+  "gemini": {
+    "brands_found": 4,
+    "time_seconds": 3.594676,
+    "brands": {
+      "brands": [
+        {
+          "name": "LOGO",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 136,
+            "y": 90,
+            "width": 170,
+            "height": 40
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The word 'LOGO' next to a stylized asterisk."
+        },
+        {
+          "name": "BRAND KIT",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 40,
+            "y": 380,
+            "width": 400,
+            "height": 70
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The text 'BRAND KIT' in large, bold letters."
+        },
+        {
+          "name": "PRESENTATION",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 40,
+            "y": 460,
+            "width": 400,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The text 'PRESENTATION' below 'BRAND KIT'."
+        },
+        {
+          "name": "Thrasher",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 650,
+            "y": 220,
+            "width": 100,
+            "height": 20
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Logo on the skater's hat, appears to be 'Thrasher'."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1674,
+        "height": 934
+      },
+      "total_brands_found": 4,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains generic branding text ('LOGO', 'BRAND KIT', 'PRESENTATION') which are treated as brands as per guidelines. A specific brand 'Thrasher' is visible on the skater's hat."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 8.395574,
+    "brands": {
+      "brands": [
+        {
+          "name": "Generic Logo",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 50,
+            "y": 50,
+            "width": 150,
+            "height": 150
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "A generic logo symbol with text 'LOGO' next to it."
+        },
+        {
+          "name": "Placeholder Logo",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 1200,
+            "y": 300,
+            "width": 50,
+            "height": 50
+          },
+          "type": "icon",
+          "visibility": "clear",
+          "description": "A small placeholder logo symbol on the right side."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1674,
+        "height": 934
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains generic and placeholder logos, likely used for a brand kit presentation."
+    },
+    "model_confidence": 0.8703183968677124
+  }
+}

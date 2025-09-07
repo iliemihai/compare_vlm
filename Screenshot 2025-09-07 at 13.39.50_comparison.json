@@ -1,0 +1,61 @@
+{
+  "timestamp": "2025-09-07T11:38:30.132484",
+  "image": "Screenshot 2025-09-07 at 13.39.50.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 1.899308,
+    "brands": {
+      "brands": [
+        {
+          "name": "CREAM",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 579,
+            "y": 804,
+            "width": 64,
+            "height": 16
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'CREAM' on a white tube"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 936
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "medium",
+      "analysis_notes": "Only 'CREAM' on the product packaging is identifiable as a potential brand or product name. Other text elements are generic."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 1,
+    "time_seconds": 4.798091,
+    "brands": {
+      "brands": [
+        {
+          "name": "CREAM",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 850,
+            "y": 500,
+            "width": 100,
+            "height": 200
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text on a tube that reads 'CREAM'"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 936
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "medium",
+      "analysis_notes": "The image contains a product with the text 'CREAM' which could indicate branding."
+    },
+    "model_confidence": 0.8511992516961094
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-07T11:36:40.041524",
+  "image": "Screenshot 2025-09-06 at 13.01.14.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.473291,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 928
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "The image contains text 'Retail Shoes Brand' and 'Company Profile' along with illustrations of shoes. None of these elements are identifiable as specific commercial brands, logos, or identifiers."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 3.283902,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 928
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains generic text and illustrations related to shoes but no specific commercial brand logos or symbols."
+    },
+    "model_confidence": 0.8729966961720934
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-07T11:37:05.929020",
+  "image": "Screenshot 2025-09-06 at 13.05.23.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.695645,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 940
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "No commercial brands, logos, or identifiers were detected in the image. The text present ('SALES STRATEGY', 'AND', 'DIGITAL', 'MARKETING', 'MARKETING PRESENTATION') appears to be generic content for a presentation slide and does not represent any specific brand."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 3.11728,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 940
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains stylized text and design elements but no recognizable commercial brands."
+    },
+    "model_confidence": 0.9231272641346862
+  }
+}

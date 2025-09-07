@@ -1,0 +1,61 @@
+{
+  "timestamp": "2025-09-07T23:17:34.198020",
+  "image": "Screenshot 2025-09-07 at 13.36.45.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 2.142707,
+    "brands": {
+      "brands": [
+        {
+          "name": "CAREWAVE",
+          "confidence": 0.95,
+          "bounding_box": {
+            "x": 820,
+            "y": 25,
+            "width": 390,
+            "height": 290
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Carewave logo and text"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 942
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a clear 'CAREWAVE' logo and text in the top right corner. The text 'HEALTHCARE PROVIDER BRAND' is generic and not a brand itself."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 1,
+    "time_seconds": 6.589321,
+    "brands": {
+      "brands": [
+        {
+          "name": "CAREWAVE",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 1300,
+            "y": 100,
+            "width": 200,
+            "height": 100
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Stylized logo with text 'CAREWAVE' and abstract symbol"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 942
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a clear logo for 'CAREWAVE' with a stylized symbol."
+    },
+    "model_confidence": 0.8843299944162559
+  }
+}

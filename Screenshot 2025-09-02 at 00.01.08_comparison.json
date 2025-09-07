@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-09-07T11:36:25.469427",
+  "image": "Screenshot 2025-09-02 at 00.01.08.png",
+  "gemini": {
+    "brands_found": 2,
+    "time_seconds": 2.122749,
+    "brands": {
+      "brands": [
+        {
+          "name": "West Trave University",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 80,
+            "y": 90,
+            "width": 260,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "University name text"
+        },
+        {
+          "name": "West Trave University Logo",
+          "confidence": 0.85,
+          "bounding_box": {
+            "x": 80,
+            "y": 90,
+            "width": 40,
+            "height": 30
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Stylized 'W' logo next to the university name"
+        }
+      ],
+      "image_dimensions": {
+        "width": 808,
+        "height": 444
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains the name and logo of 'West Trave University' as the primary brand identifiers. No other commercial brands were detected."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 8.824081,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 808,
+        "height": 444
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "The image contains text and design elements related to a seminar but no recognizable commercial brand logos or symbols."
+    },
+    "model_confidence": 0.8976375222818046
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "timestamp": "2025-09-07T11:35:59.500385",
+  "image": "Screenshot 2025-09-01 at 23.31.08.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 2.010876,
+    "brands": {
+      "brands": [
+        {
+          "name": "UNIVERSITY NAME",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 78,
+            "y": 100,
+            "width": 159,
+            "height": 38
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'UNIVERSITY NAME' with a stylized logo next to it, likely a placeholder for a university brand."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 922
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a placeholder for a university brand, including a stylized logo and the text 'UNIVERSITY NAME'. No other commercial brands or logos are present."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 6.464877,
+    "brands": {
+      "brands": [
+        {
+          "name": "University Name",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 50,
+            "y": 30,
+            "width": 200,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text in logo position"
+        },
+        {
+          "name": "Placeholder Logo",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 20,
+            "y": 20,
+            "width": 50,
+            "height": 50
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Generic logo shape"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 922
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains placeholder text and logo elements suggesting a university branding."
+    },
+    "model_confidence": 0.9016614620669262
+  }
+}

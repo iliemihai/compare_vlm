@@ -1,0 +1,87 @@
+{
+  "timestamp": "2025-09-07T11:36:14.373871",
+  "image": "Screenshot 2025-09-02 at 00.01.01.png",
+  "gemini": {
+    "brands_found": 2,
+    "time_seconds": 2.134315,
+    "brands": {
+      "brands": [
+        {
+          "name": "CIRCUIT INNOVATION SYSTEMS CO.",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 491,
+            "y": 272,
+            "width": 194,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'CIRCUIT INNOVATION SYSTEMS CO.' next to a logo."
+        },
+        {
+          "name": "Circuit Innovation Systems Co. Logo",
+          "confidence": 0.85,
+          "bounding_box": {
+            "x": 464,
+            "y": 272,
+            "width": 25,
+            "height": 25
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Red and white stylized logo next to the company name."
+        }
+      ],
+      "image_dimensions": {
+        "width": 814,
+        "height": 448
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a clear brand name and its associated logo for 'CIRCUIT INNOVATION SYSTEMS CO.'. No other commercial brands were detected."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 7.402419,
+    "brands": {
+      "brands": [
+        {
+          "name": "Circuit Innovation Systems Co.",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 400,
+            "y": 50,
+            "width": 200,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text logo for Circuit Innovation Systems Co."
+        },
+        {
+          "name": "Circuit Innovation Systems Co. Logo",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 370,
+            "y": 50,
+            "width": 30,
+            "height": 30
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Symbol logo for Circuit Innovation Systems Co."
+        }
+      ],
+      "image_dimensions": {
+        "width": 814,
+        "height": 448
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "Detected clear branding for Circuit Innovation Systems Co. with both text and symbol logos."
+    },
+    "model_confidence": 0.9052305005289231
+  }
+}

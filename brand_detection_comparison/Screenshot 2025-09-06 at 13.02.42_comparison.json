@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-09-07T23:16:30.691961",
+  "image": "Screenshot 2025-09-06 at 13.02.42.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.649336,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 940
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "The image contains text 'Farmers Market Posters' and 'Support Local' along with illustrations of fruits and vegetables. None of these elements are identifiable as commercial brands, logos, or identifiers."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 1,
+    "time_seconds": 9.060791,
+    "brands": {
+      "brands": [
+        {
+          "name": "Support Local",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 1100,
+            "y": 600,
+            "width": 200,
+            "height": 100
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text in an oval shape with stars around it"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 940
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains playful fruit and vegetable characters with a focus on local support."
+    },
+    "model_confidence": 0.854475484493553
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-09-07T23:16:19.933594",
+  "image": "Screenshot 2025-09-06 at 13.01.49.png",
+  "gemini": null,
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 4.267206,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1672,
+        "height": 932
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains design elements and text that suggest branding but do not represent any specific commercial brand."
+    },
+    "model_confidence": 0.8868866000166853
+  }
+}

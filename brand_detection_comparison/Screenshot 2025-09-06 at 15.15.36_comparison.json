@@ -1,0 +1,74 @@
+{
+  "timestamp": "2025-09-07T23:17:12.913957",
+  "image": "Screenshot 2025-09-06 at 15.15.36.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 2.38313,
+    "brands": {
+      "brands": [
+        {
+          "name": "Feminine Brand",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 37,
+            "y": 48,
+            "width": 146,
+            "height": 146
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Circular logo with text 'Feminine Brand' and a stylized 'fb' monogram."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 930
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a clear 'Feminine Brand' logo and text. The text 'Branding kit' is generic and not considered a brand."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 13.035165,
+    "brands": {
+      "brands": [
+        {
+          "name": "Feminine Brand",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 50,
+            "y": 50,
+            "width": 100,
+            "height": 100
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Circular logo with text 'Feminine Brand' and stylized letters."
+        },
+        {
+          "name": "Branding kit",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 1200,
+            "y": 700,
+            "width": 200,
+            "height": 100
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'Branding kit' in stylized font."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1666,
+        "height": 930
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains stylized branding elements with a focus on a feminine theme."
+    },
+    "model_confidence": 0.9105368147362219
+  }
+}

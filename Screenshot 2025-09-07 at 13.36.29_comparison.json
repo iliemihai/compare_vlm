@@ -1,0 +1,87 @@
+{
+  "timestamp": "2025-09-07T11:37:45.415921",
+  "image": "Screenshot 2025-09-07 at 13.36.29.png",
+  "gemini": {
+    "brands_found": 2,
+    "time_seconds": 2.615261,
+    "brands": {
+      "brands": [
+        {
+          "name": "MEDIAHUB",
+          "confidence": 0.95,
+          "bounding_box": {
+            "x": 798,
+            "y": 28,
+            "width": 107,
+            "height": 29
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'MEDIAHUB' in a box at the top right."
+        },
+        {
+          "name": "RODE",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 454,
+            "y": 300,
+            "width": 50,
+            "height": 19
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "RODE logo on the microphone attached to the camera."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 942
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "Detected 'MEDIAHUB' as a prominent text brand and 'RODE' as a logo on the camera equipment. The text 'MEDIA COMPANY BRAND' at the bottom is generic and not a specific brand."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 6.614329,
+    "brands": {
+      "brands": [
+        {
+          "name": "MEDIAHUB",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 1470,
+            "y": 10,
+            "width": 150,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text in a box at the top right corner"
+        },
+        {
+          "name": "MEDIA COMPANY BRAND",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 10,
+            "y": 800,
+            "width": 1644,
+            "height": 100
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Large text at the bottom of the image"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 942
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains clear text elements that suggest branding."
+    },
+    "model_confidence": 0.9050807655050609
+  }
+}

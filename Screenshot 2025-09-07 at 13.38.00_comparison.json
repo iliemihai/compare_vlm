@@ -1,0 +1,87 @@
+{
+  "timestamp": "2025-09-07T11:38:11.556026",
+  "image": "Screenshot 2025-09-07 at 13.38.00.png",
+  "gemini": {
+    "brands_found": 2,
+    "time_seconds": 2.490053,
+    "brands": {
+      "brands": [
+        {
+          "name": "BRAND NAME",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 36,
+            "y": 18,
+            "width": 126,
+            "height": 18
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Placeholder text 'BRAND NAME' in the top left corner."
+        },
+        {
+          "name": "SLIDESCARNIVAL",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 1494,
+            "y": 18,
+            "width": 128,
+            "height": 18
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'SLIDESCARNIVAL' in the top right corner."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1658,
+        "height": 930
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains two text-based brand identifiers: 'BRAND NAME' which appears to be a placeholder, and 'SLIDESCARNIVAL' which is likely a branding for the template or design source. No other commercial brands or logos are visible."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 10.053884,
+    "brands": {
+      "brands": [
+        {
+          "name": "Brand Name",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 20,
+            "y": 20,
+            "width": 150,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'BRAND NAME' in the top left corner"
+        },
+        {
+          "name": "SlidesCarnival",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 1450,
+            "y": 20,
+            "width": 150,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'SLIDESCARNIVAL' in the top right corner"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1658,
+        "height": 930
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains placeholder text for branding and attribution."
+    },
+    "model_confidence": 0.9338209925297035
+  }
+}

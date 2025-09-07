@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-09-07T11:36:34.770952",
+  "image": "Screenshot 2025-09-06 at 13.00.45.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.509613,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 930
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "The image contains placeholder text 'COMPANY NAME' and 'BRANDING KIT' which are not actual commercial brands. The design elements are generic and do not represent any specific brand or logo."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 7.673323,
+    "brands": {
+      "brands": [
+        {
+          "name": "Company Name",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 20,
+            "y": 20,
+            "width": 150,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text in logo position"
+        },
+        {
+          "name": "Placeholder Logo",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 100
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Square logo with a cut-out center"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 930
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "Detected placeholder branding elements."
+    },
+    "model_confidence": 0.9017795082841604
+  }
+}

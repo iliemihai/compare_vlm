@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-09-07T11:38:22.964020",
+  "image": "Screenshot 2025-09-07 at 13.39.30.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 1.960236,
+    "brands": {
+      "brands": [
+        {
+          "name": "BAKERY BRAND",
+          "confidence": 0.0,
+          "bounding_box": {
+            "x": 48,
+            "y": 341,
+            "width": 386,
+            "height": 164
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'BAKERY BRAND' which is explicitly stated as a brand in the image."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1660,
+        "height": 928
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "low",
+      "analysis_notes": "The image explicitly states 'BAKERY BRAND' as text. No other commercial brands, logos, or identifiers are present. The text 'marketing plan' and 'MARKETING PRESENTATION' are generic descriptors, not brands. The hearts and 'love!' are decorative elements."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 3.413977,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1660,
+        "height": 928
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains text and design elements related to a bakery marketing plan, but no recognizable commercial brands or logos."
+    },
+    "model_confidence": 0.8634062352798989
+  }
+}

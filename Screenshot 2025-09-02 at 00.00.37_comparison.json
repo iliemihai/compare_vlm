@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-09-07T11:36:04.723889",
+  "image": "Screenshot 2025-09-02 at 00.00.37.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 1.93201,
+    "brands": {
+      "brands": [
+        {
+          "name": "CRIMSWEST ACADEMY",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 450,
+            "y": 82,
+            "width": 140,
+            "height": 28
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'CRIMSWEST ACADEMY' with a stylized logo above it."
+        }
+      ],
+      "image_dimensions": {
+        "width": 812,
+        "height": 472
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a clear brand identifier for 'CRIMSWEST ACADEMY' including both text and a logo. No other commercial brands were detected."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 2.516308,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 812,
+        "height": 472
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains text and symbols related to a seminar but no recognizable commercial brands."
+    },
+    "model_confidence": 0.8870584733096858
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "timestamp": "2025-09-07T23:15:59.085450",
+  "image": "Screenshot 2025-09-02 at 00.01.08.png",
+  "gemini": {
+    "brands_found": 2,
+    "time_seconds": 2.437957,
+    "brands": {
+      "brands": [
+        {
+          "name": "West Trave University",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 80,
+            "y": 90,
+            "width": 260,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "University name text"
+        },
+        {
+          "name": "West Trave University Logo",
+          "confidence": 0.85,
+          "bounding_box": {
+            "x": 80,
+            "y": 90,
+            "width": 40,
+            "height": 30
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Stylized 'W' logo next to the university name"
+        }
+      ],
+      "image_dimensions": {
+        "width": 808,
+        "height": 444
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains the name and logo of 'West Trave University' as the primary brand identifiers. No other commercial brands were detected."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 8.14768,
+    "brands": {
+      "brands": [
+        {
+          "name": "West Trave University",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 10,
+            "y": 10,
+            "width": 150,
+            "height": 30
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text reading 'West Trave University' in logo position"
+        },
+        {
+          "name": "Heart Icon",
+          "confidence": 0.5,
+          "bounding_box": {
+            "x": 750,
+            "y": 10,
+            "width": 40,
+            "height": 40
+          },
+          "type": "icon",
+          "visibility": "clear",
+          "description": "Heart icon in a square, possibly a favorite or like symbol"
+        }
+      ],
+      "image_dimensions": {
+        "width": 808,
+        "height": 444
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "medium",
+      "analysis_notes": "The image contains a university name and a heart icon, which may not represent commercial brands."
+    },
+    "model_confidence": 0.885262724580231
+  }
+}

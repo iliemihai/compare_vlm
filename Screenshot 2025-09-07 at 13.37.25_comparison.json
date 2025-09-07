@@ -1,0 +1,47 @@
+{
+  "timestamp": "2025-09-07T11:37:58.316885",
+  "image": "Screenshot 2025-09-07 at 13.37.25.png",
+  "gemini": {
+    "brands_found": 1,
+    "time_seconds": 1.757963,
+    "brands": {
+      "brands": [
+        {
+          "name": "nisolo",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 70,
+            "y": 776,
+            "width": 100,
+            "height": 20
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Brand name 'nisolo' on a small container"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 936
+      },
+      "total_brands_found": 1,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a single clear brand name 'nisolo' on a product container. Other text elements are generic titles or names."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 3.22815,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1664,
+        "height": 936
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains text and design elements that appear to be placeholders or generic, with no recognizable commercial brands."
+    },
+    "model_confidence": 0.8570487995964257
+  }
+}

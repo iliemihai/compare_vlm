@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-07T23:16:37.207892",
+  "image": "Screenshot 2025-09-06 at 13.05.08.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.884055,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 938
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "No discernible commercial brands, logos, or identifiers were detected in the image. The text 'AGENDA PROJECT PROPOSAL' and '3D MEMPHIS PRESENTATION' are generic and do not represent specific brands."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 4.196959,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1670,
+        "height": 938
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains stylized text and design elements but no recognizable commercial brands or logos."
+    },
+    "model_confidence": 0.927005392038667
+  }
+}

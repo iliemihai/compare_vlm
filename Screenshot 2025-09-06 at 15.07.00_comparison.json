@@ -1,0 +1,113 @@
+{
+  "timestamp": "2025-09-07T11:37:25.258154",
+  "image": "Screenshot 2025-09-06 at 15.07.00.png",
+  "gemini": {
+    "brands_found": 4,
+    "time_seconds": 3.037062,
+    "brands": {
+      "brands": [
+        {
+          "name": "LOGO",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 136,
+            "y": 90,
+            "width": 170,
+            "height": 40
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The word 'LOGO' next to a stylized asterisk."
+        },
+        {
+          "name": "BRAND KIT",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 40,
+            "y": 380,
+            "width": 400,
+            "height": 70
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The text 'BRAND KIT' in large, bold letters."
+        },
+        {
+          "name": "PRESENTATION",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 40,
+            "y": 460,
+            "width": 400,
+            "height": 50
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "The text 'PRESENTATION' below 'BRAND KIT'."
+        },
+        {
+          "name": "Thrasher",
+          "confidence": 0.7,
+          "bounding_box": {
+            "x": 650,
+            "y": 220,
+            "width": 100,
+            "height": 20
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Logo on the skater's hat, appears to be 'Thrasher'."
+        }
+      ],
+      "image_dimensions": {
+        "width": 1674,
+        "height": 934
+      },
+      "total_brands_found": 4,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains generic branding text ('LOGO', 'BRAND KIT', 'PRESENTATION') which are treated as brands as per guidelines. A specific brand 'Thrasher' is visible on the skater's hat."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 2,
+    "time_seconds": 15.576885,
+    "brands": {
+      "brands": [
+        {
+          "name": "LOGO",
+          "confidence": 0.9,
+          "bounding_box": {
+            "x": 50,
+            "y": 30,
+            "width": 150,
+            "height": 50
+          },
+          "type": "logo",
+          "visibility": "clear",
+          "description": "Black starburst symbol with the word 'LOGO' next to it"
+        },
+        {
+          "name": "Brand Kit Presentation",
+          "confidence": 0.8,
+          "bounding_box": {
+            "x": 100,
+            "y": 200,
+            "width": 300,
+            "height": 100
+          },
+          "type": "text",
+          "visibility": "clear",
+          "description": "Text 'BRAND KIT PRESENTATION' in bold white letters"
+        }
+      ],
+      "image_dimensions": {
+        "width": 1674,
+        "height": 934
+      },
+      "total_brands_found": 2,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains a placeholder logo and text indicating a brand kit presentation."
+    },
+    "model_confidence": 0.8863639864231241
+  }
+}
