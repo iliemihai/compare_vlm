@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-07T23:17:58.814523",
+  "image": "Screenshot 2025-09-07 at 13.39.08.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.973801,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 934
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "No discernible commercial brands, logos, or identifiers were detected in the image. The text 'Surf Brand MK Campaign' appears to be descriptive text within the image's design, not a specific brand name or logo."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 4.099589,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1668,
+        "height": 934
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains generic design elements and text but no identifiable commercial brands."
+    },
+    "model_confidence": 0.8952625391282039
+  }
+}

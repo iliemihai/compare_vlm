@@ -11,8 +11,8 @@ import pandas as pd
 from datetime import datetime
 
 # Configure APIs
-GEMINI_API_KEY = "AIzaSyBHrzypdLAEt6ewtZEtaRe6CjATVu3pvWA"
-OPENAI_API_KEY = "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"  # ADD YOUR OPENAI KEY HERE
+GEMINI_API_KEY = ""
+OPENAI_API_KEY = ""  # ADD YOUR OPENAI KEY HERE
 
 # Gemini config
 GEMINI_MODEL = "gemini-2.5-flash-image-preview"

@@ -1,0 +1,33 @@
+{
+  "timestamp": "2025-09-07T23:18:20.926375",
+  "image": "Screenshot 2025-09-07 at 13.40.24.png",
+  "gemini": {
+    "brands_found": 0,
+    "time_seconds": 1.845905,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1660,
+        "height": 932
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "low",
+      "analysis_notes": "The image contains the words 'Branding Kit' and some abstract shapes, but no identifiable commercial brands, logos, or identifiers were detected."
+    }
+  },
+  "gpt4o": {
+    "brands_found": 0,
+    "time_seconds": 4.79792,
+    "brands": {
+      "brands": [],
+      "image_dimensions": {
+        "width": 1660,
+        "height": 932
+      },
+      "total_brands_found": 0,
+      "detection_confidence": "high",
+      "analysis_notes": "The image contains text 'Branding Kit' and a circular design element, but no recognizable commercial brand logos or symbols."
+    },
+    "model_confidence": 0.9093952678238527
+  }
+}
